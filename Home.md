@@ -83,8 +83,10 @@ There's WAmmoType Enum For Original CS Ammoes.
 I'll Write Wiki For That And For Some Others Later, You Can View Natives From CSWM Include File.
 
 Other CSWM Natives:
+
+`PrecacheWeaponModel(Name, ...)` // Precaches Weappon Models (This Is Same As precache_model), Infinite Arguments
 `PrecacheWeaponSound(Name, ...)` // Precaches Weappon Sounds (This Is Same As precache_sound), Infinite Arguments
-`PrecacheWeaponSound(Name, ...)` // Precaches Weappon Sounds (This Is Same As precache_sound), Infinite Arguments
+`PrecacheWeaponGeneric(Name, ...)` // Precaches Weappon Generics (This Is Same As precache_generic), Infinite Arguments
 
 
 
