@@ -85,13 +85,13 @@ I'll Write Wiki For That And For Some Others Later, You Can View Natives From CS
 Other CSWM Natives:
 
 `PrecacheWeaponModel(Name, ...)`
-// Precaches Weappon Models (This Is Same As precache_model), Infinite Arguments
+Precaches Weappon Models (This Is Same As precache_model), Infinite Arguments
 
 `PrecacheWeaponSound(Name, ...)`
-// Precaches Weappon Sounds (This Is Same As precache_sound), Infinite Arguments
+Precaches Weappon Sounds (This Is Same As precache_sound), Infinite Arguments
 
 `PrecacheWeaponGeneric(Name, ...)`
-// Precaches Weappon Generics (This Is Same As precache_generic), Infinite Arguments
+Precaches Weappon Generics (This Is Same As precache_generic), Infinite Arguments
 
 
 
