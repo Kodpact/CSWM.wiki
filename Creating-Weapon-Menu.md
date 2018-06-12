@@ -10,7 +10,7 @@ If you are going to create your own menu for your weapons, then this code may he
         {
                 register_plugin("Weapons Menu", "1.44 Beta", "Ghost");
                 WeaponsMenu = menu_create("Weapons Menu:\n", "Handler_WeaponsMenu");
-                register_clcmd("say /wmenu", "ClCmd_WeaponMenu");
+                register_clcmd("say /wmenu", "ClCmd_WeaponsMenu");
         }
 
         public plugin_cfg()
