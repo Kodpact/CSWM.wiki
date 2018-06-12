@@ -4,12 +4,13 @@ If you are going to create your own menu for your weapons, then this code may he
         #include <amxmisc>
         #include <cswm>
 
-        new WeaponMenu;
+        new WeaponsMenu;
 
         public plugin_init()
         {
                 register_plugin("Weapons Menu", "1.44 Beta", "Ghost");
-                WeaponMenu = menu_create("Weapons Menu:\n", "Handler_WeaponsMenu");
+                WeaponsMenu = menu_create("Weapons Menu:\n", "Handler_WeaponsMenu");
+                register_clcmd("say /wmenu", "ClCmd_WeaponMenu");
         }
 
         public plugin_cfg()
@@ -18,8 +19,16 @@ If you are going to create your own menu for your weapons, then this code may he
 	        for (new Index = 0; Index < GetWeaponCount(); Index++)
 	        {
 		        GetWeaponName(Index, WeaponName, charsmax(WeaponName));
-		        menu_additem(WeaponMenu, WeaponName);
+		        menu_additem(WeaponsMenu, WeaponName);
 	        }
+        }
+
+        public ClCmd_WeaponsMenu(PlayerID)
+        {
+                if (!is_user_alive(PlayerID))
+                        return;
+        
+                menu_display(PlayerID, WeaponsMenu);
         }
 
         public Handler_WeaponsMenu(PlayerID, MenuID, ItemID)
