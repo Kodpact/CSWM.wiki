@@ -1,0 +1,37 @@
+If you are going to create your own menu for your weapons, then this code may help you.
+
+        #include <amxmodx>
+        #include <amxmisc>
+        #include <cswm>
+
+        new WeaponMenu;
+
+        public plugin_init()
+        {
+                register_plugin("Weapons Menu", "1.44 Beta", "Ghost");
+                WeaponMenu = menu_create("Weapons Menu:\n", "Handler_WeaponsMenu");
+        }
+
+        public plugin_cfg()
+        {
+	        new WeaponName[32];
+	        for (new Index = 0; Index < GetWeaponCount(); Index++)
+	        {
+		        GetWeaponName(Index, WeaponName, charsmax(WeaponName));
+		        menu_additem(WeaponMenu, WeaponName);
+	        }
+        }
+
+        public Handler_WeaponsMenu(PlayerID, MenuID, ItemID)
+        {
+                if (ItemID < 0 || !is_user_alive(PlayerID))
+                return;
+        
+                new WeaponName[32];
+                GetWeaponName(ItemID, WeaponName, charsmax(WeaponName));
+                // AMXX 1.8.3 native
+                client_print_color(PlayerID, 0, "You Have Bought:^03 %s^01.", WeaponName);
+                GiveWeaponByID(PlayerID, ItemID);
+        }
+
+To fix code format in AMXX Studio, use Tools > Indenter.
