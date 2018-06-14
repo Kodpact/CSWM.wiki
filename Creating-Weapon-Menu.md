@@ -34,7 +34,7 @@ If you are going to create your own menu for your weapons, then this code may he
         public Handler_WeaponsMenu(PlayerID, MenuID, ItemID)
         {
                 if (ItemID < 0 || !is_user_alive(PlayerID))
-                return;
+                        return;
         
                 new WeaponName[32];
                 GetWeaponName(ItemID, WeaponName, charsmax(WeaponName));
