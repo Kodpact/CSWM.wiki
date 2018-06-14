@@ -38,8 +38,11 @@ If you are going to create your own menu for your weapons, then this code may he
         
                 new WeaponName[32];
                 GetWeaponName(ItemID, WeaponName, charsmax(WeaponName));
-                // AMXX 1.8.3 native
+                #if AMXX_VERSION_NUM == 183
                 client_print_color(PlayerID, 0, "You Have Bought:^03 %s^01.", WeaponName);
+                #else
+                client_print(PlayerID, print_chat, "You Have Bought: %s.", WeaponName);
+                #endif
                 GiveWeaponByID(PlayerID, ItemID);
         }
 
