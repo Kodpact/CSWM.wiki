@@ -1,11 +1,8 @@
-Welcome to the CSWM wiki!
+# Welcome to the CSWM wiki!
 
-Creating Weapons is very easy, as you do not need to hook forwards using hamsandwich.
+## Creating Weapon
 
-
-============================== **Creating Weapon** ==============================
-
-This will create weapon & returns its index in weapons array.
+This will create and return weapons index in weapons array.
 
 `new Weapon = CreateWeapon("m82", Sniper, "Parker Hale M82");`
 
@@ -17,9 +14,9 @@ Function Parameters:
 CSWM Module Does Nothing With Weapon Name, But You May Create Weapon Menu Using AMXX, So You Will Need Weapon Name.
 Weapon Type Can Be Pistol (P228), ShotGun (XM1014), Rifle (AK47), Sniper (AWP).
 
-============================== **Editing Weapon Parameters** ==============================
+## Editing Weapon Parameters
 
-At First We Have To Create Weapon Deploy (Coz You Are Deploying Weapon Before Shooting From It :gun: )
+At first we have to build weapons' deploy
 
 `BuildWeaponDeploy(Weapon, 4, 1.0);`
 
@@ -28,12 +25,8 @@ Function Parameters:
 * Deploy Animation Index
 * Deploy Animation Duration
 
-You Will Need Half Life Model Viewer Coz You Don't Know Those Parameters.
-First Open Your Weapons ViewModel
-And Open Sequences Tab (Not Sure If Tab Is Called Such Name)
-And Get Weapons Deploy Anim & Its Duration.
-
-Next One Is Shooting Parameters
+You will need 'Half Life Model Viewer' for animations.
+Next we have to build weapons' shoot.
 
 `BuildWeaponShoot(Weapon, { 1, 2, 1 }, 46.0 / 30, 0.1, 0.9, 0.7);`
 
@@ -45,7 +38,7 @@ Function Parameters:
 * Damage (Damage Multiplier For Weapon)
 * Recoil (Recoil Multiplier For Weapon)
 
-Damage & Recoil Multipliers Are Actually Multipliers Of Their Original Weapons. :gun: 
+Damage & Recoil multipliers are actually multipliers of their original weapons. :gun: 
 
 Reload Time! (No Ammo? :running_man:)
 
@@ -56,8 +49,8 @@ Function Parameters:
 * Reload Animation
 * Reload Time
 
-I Think Here Everything Is Easy To Understand, So Lets Continue. :sheep:
-Next, You Have To Set Weapons Attack Sound.
+I think here everything is easy to understand, so lets continue. :sheep:
+Next, you have to set weapons attack sound.
 
 `BuildWeaponFireSound(Weapon, "weapons/m82-1.wav");`
 
@@ -65,10 +58,8 @@ Function Parameters:
 * Weapon Index
 * Sound Name
 
-Make Sure Sound Name Is Into Following Directory cstrike/sound/* :ocean:
-
-What Is A Weapon Without Ammunition? :dagger: 
-So Lets Build Our Weapons Ammunition
+Make sure sound name is into following directory cstrike/sound/* :ocean:
+Building weapons' ammunition
 
 `BuildWeaponAmmunition(Weapon, 10, WAmmoType_762Nato)`
 
@@ -77,25 +68,6 @@ Function Parameters:
 * Weapon Clip Size
 * Weapon Ammo Index
 
-Weapon Ammo Index ? What is This ?
-Well, Zombie Mods' Extra Items Are Using Its Original Weapons' Ammo Type, So That's Bad, But Using This Module You Can Set Your Own Ammo Type On Weapon, And You Can Create A New One Too! :+1: 
-There's WAmmoType Enum For Original CS Ammoes.
-I'll Write Wiki For That And For Some Others Later, You Can View Natives From CSWM Include File.
-
-Other CSWM Natives:
-
-`PrecacheWeaponModel(Name, ...)`
-
-Precaches Weappon Models (This Is Same As precache_model), Infinite Arguments
-
-`PrecacheWeaponSound(Name, ...)`
-
-Precaches Weappon Sounds (This Is Same As precache_sound), Infinite Arguments
-
-`PrecacheWeaponGeneric(Name, ...)`
-
-Precaches Weappon Generics (This Is Same As precache_generic), Infinite Arguments
-
-
-
-
+Weapon ammo index ? What is this ?
+Well, Zombie Mods Extra Items are using its original weapons' ammo type, so that's bad, but using this module you can set your own ammo type on weapon, and you can create a new one too! :+1: 
+There's WAmmoType enum for Original CS Ammos.
