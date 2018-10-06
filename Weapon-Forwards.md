@@ -1,8 +1,7 @@
 Weapon Forwards are main things for creating custom weapons. There are few forwards that will help you to customize weapon on call:
 
-WForward_SpawnPost - After weapon is given to player.
-
-WForward_DeployPost - After player deploys a weapon.
+- WForward_SpawnPost - After weapon is given to player.
+- WForward_DeployPost - After player deploys a weapon.
 
 WForward_PrimaryAttackPre - Before primary attack is called, you can prevent it.
 
