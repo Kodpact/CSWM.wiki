@@ -3,7 +3,7 @@ Weapon Forwards are main things for creating custom weapons. There are few forwa
 - WForward_SpawnPost - After weapon is given to player.
 - WForward_DeployPost - After player deploys a weapon.
 - WForward_PrimaryAttackPre - Before primary attack is called, you can prevent it.
-- WForward_PrimaryAttackPrePost - Primary Attack is called but Recoil, Animation (And possibly Attack2 parameters too) is not set.
+- WForward_PrimaryAttackPrePost - Primary Attack is called but Recoil, Animation (And possibly Attack2 parameters too) are  not set.
 - WForward_PrimaryAttackPost - After primary attack is called.
 - WForward_SecondaryAttackPre - Before secondary attack is called, you can prevent it.
 - WForward_SecondaryAttackPost - After secondary attack is called.
