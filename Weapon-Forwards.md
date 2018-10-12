@@ -9,7 +9,7 @@ Weapon Forwards are main things for creating custom weapons. There are few forwa
 - WForward_SecondaryAttackPost - After secondary attack is called.
 - WForward_ReloadPre - Before player tries to reload, you can prevent it.
 - WForward_ReloadPost - After reload is called, not after player has reloaded, but when started.
-- WFoward_HolsterPost - After player retires a weapon. (Deploys another or drops current one)
+- WForward_HolsterPost - After player retires a weapon. (Deploys another or drops current one)
 - WForward_DropPost - After player drops weapon.
 - WForward_DamagePre - Before weapon damages someone.
 - WForward_DamagePost - After weapon damages someone.
