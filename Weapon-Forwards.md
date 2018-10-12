@@ -15,7 +15,7 @@ Weapon Forwards are main things for creating custom weapons. There are few forwa
 - WForward_DamagePost - After weapon damages someone.
 
 
-Following code creates weapon and hooks primary attack pre forward (Function should have 1 parameter - weapon entity index):
+Following code creates weapon and hooks primary attack pre forward (Function should have only 1 parameter - weapon entity index):
 
      new Weapon = CreateWeapon("oicw", Rifle, "OICW");
      RegisterWeaponForward(Weapon, WForward_PrimaryAttackPre, "OICW_PrimaryAttackPre");
